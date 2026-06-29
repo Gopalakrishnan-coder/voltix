@@ -1,0 +1,6 @@
+{
+  "name": "City Bus Simulator",
+  "description": "An interactive 2D city bus driving and route management simulator. Pick up passengers, manage schedules, buy upgrades, and expand your transit network.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
